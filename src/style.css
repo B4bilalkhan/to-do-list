@@ -1,0 +1,128 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.todo-list {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  min-width: 350px;
+  text-align: center;
+}
+
+
+.todo-list h1 {
+  margin-bottom: 1.5rem;
+  color: #6366f1;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+
+.add-button {
+  padding: 0.5rem 1.2rem;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.add-button:hover {
+  background: #4338ca;
+}
+
+.add-button{
+    background-color: #4CAF50;
+}
+
+.add-button:hover{
+    background-color: #25f00e;
+}
+
+
+.delete-button {
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  transition: background 0.2s, color 0.2s;
+}
+.delete-button:hover {
+  background: #b91c1c;
+}
+
+
+.todo-list input[type="text"] {
+  padding: 0.5rem 1rem;
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  margin-right: 0.5rem;
+  transition: border-color 0.2s;
+  width: 220px;
+  color: #374151;
+}
+.todo-list input[type="text"]:focus {
+  border-color: #6366f1;
+}
+
+
+ol {
+  margin-top: 2rem;
+  padding-left: 1.2rem;
+  text-align: left;
+}
+
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.task-text {
+  flex: 1;
+  font-size: 1.08rem;
+  color: #374151;
+}
+
+
+.move-button {
+  background: #e0e7ff;
+  color: #6366f1;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  transition: background 0.2s, color 0.2s;
+}
+.move-button:hover {
+  background: #6366f1;
+  color: #fff;
+}
+
+
+body{
+    background-color: #f4f4f4;
+    padding: 20px;
+}
